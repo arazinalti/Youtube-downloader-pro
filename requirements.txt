@@ -1,0 +1,6 @@
+yt-dlp
+customtkinter
+CTkMessagebox
+Pillow
+pysocks
+requests
