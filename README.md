@@ -37,3 +37,24 @@ The interface has a URL bar, quality options, a progress bar, and a download but
 
 ## How to run it
 
+## Project files
+
+- main.py - starts the program
+- downloader.py - handles downloading
+- ui.py - the interface
+- requirements.txt - list of packages needed
+
+## License
+
+MIT License. You can use and modify it freely.
+
+## Contact
+
+If you have questions or suggestions, open an issue on GitHub.
+
+---
+
+<div align="center">
+Made with Python
+</div>
+
