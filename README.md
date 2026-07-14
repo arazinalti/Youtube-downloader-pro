@@ -37,6 +37,11 @@ The interface has a URL bar, quality options, a progress bar, and a download but
 
 ## How to run it
 
+git clone https://github.com/arazinalti/Youtube-downloader-pro.git
+cd Youtube-downloader-pro
+pip install -r requirements.txt
+python main.py
+
 ## Project files
 
 - main.py - starts the program
