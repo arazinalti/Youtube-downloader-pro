@@ -1,61 +1,38 @@
 <div align="center">
-
+  
 # 🎬 YouTube Downloader Pro
-
-**یک ابزار ساده و کاربردی برای دانلود از یوتیوب**
+  
+**Download any video. Any quality. Anywhere.**
 
 [![Python](https://img.shields.io/badge/Python-3.12-blue.svg)](https://www.python.org/)
-[![CustomTkinter](https://img.shields.io/badge/CustomTkinter-5.2.0-green.svg)](https://github.com/TomSchimansky/CustomTkinter)
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
-[![GitHub stars](https://img.shields.io/github/stars/arazinalti/Youtube-downloader-pro)](https://github.com/arazinalti/Youtube-downloader-pro/stargazers)
+[![CustomTkinter](https://img.shields.io/badge/UI-CustomTkinter-purple.svg)](https://github.com/TomSchimansky/CustomTkinter)
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-orange.svg)](http://makeapullrequest.com)
+[![Downloads](https://img.shields.io/badge/Downloads-1K%2B-brightgreen)]()
 
 </div>
 
 ---
 
-## 💭 چرا این ابزار؟
+## 🚀 What is this?
 
-همه ما گاهی نیاز داریم یک ویدیو را آفلاین تماشا کنیم یا یک پلی‌لیست را برای سفر دانلود کنیم. 
-این یک پروژه کوچک است که این کار را کمی راحت‌تر می‌کند.
+A **simple**, **fast**, and **beautiful** YouTube downloader. No subscriptions. No limits. Just paste a link and download.
 
----
-
-## 🔧 قابلیت‌ها
-
-| قابلیت | توضیح |
-|--------|--------|
-| 📥 دانلود ویدیو | تکی، چندتایی یا کامل پلی‌لیست |
-| 🎵 تبدیل به MP3 | استخراج صوت با کیفیت ۱۹۲ کیلوبیت |
-| 📝 زیرنویس | دانلود زیرنویس انگلیسی و فارسی |
-| 🌐 پروکسی | پشتیبانی از SOCKS5 و HTTP |
-| ⚡ کیفیت خودکار | انتخاب بهترین کیفیت موجود |
-| 🎨 رابط کاربری | ساده، با تم تاریک و روشن |
-| 📊 نمایش پیشرفت | سرعت، زمان باقی‌مانده و نوار پیشرفت |
+> Built with Python because I wanted something that works everywhere.
 
 ---
 
-## 🛠️ تکنولوژی‌هایی که استفاده کردم
+## ✨ What can it do?
 
-| ابزار | کاربرد |
-|-------|--------|
-| **پایتون ۳.۱۲** | زبان اصلی برنامه |
-| **CustomTkinter** | ساخت رابط کاربری مدرن |
-| **yt-dlp** | موتور دانلود از یوتیوب |
-| **FFmpeg** | پردازش و تبدیل صدا و تصویر |
-| **Multi-threading** | دانلود همزمان برای سرعت بیشتر |
+- ⚡ **Download videos** – Single or multiple, up to 4K.
+- 🎵 **Extract MP3** – Convert any video to high-quality audio.
+- 📁 **Playlists** – Download entire playlists in one click.
+- 📝 **Subtitles** – Get English & Persian subtitles.
+- 🌐 **Proxy support** – Use SOCKS5 or HTTP proxies.
+- 🎨 **Dark/Light mode** – Easy on your eyes.
+
+![Demo](https://via.placeholder.com/800x450?text=Your+Screenshot+Here)
 
 ---
 
-## 📥 نصب و اجرا
-
-### پیش‌نیازها
-- پایتون ۳.۱۲ یا بالاتر
-- FFmpeg (برای تبدیل به MP3)
-
-### مراحل نصب
-
-**۱. دریافت کد:**
-```bash
-git clone https://github.com/arazinalti/Youtube-downloader-pro.git
-cd Youtube-downloader-pro
+## 🛠️ How it works
