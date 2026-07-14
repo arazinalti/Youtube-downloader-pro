@@ -1,38 +1,39 @@
 <div align="center">
-  
+
 # 🎬 YouTube Downloader Pro
-  
-**Download any video. Any quality. Anywhere.**
+
+**A simple tool to download videos from YouTube**
 
 [![Python](https://img.shields.io/badge/Python-3.12-blue.svg)](https://www.python.org/)
 [![CustomTkinter](https://img.shields.io/badge/UI-CustomTkinter-purple.svg)](https://github.com/TomSchimansky/CustomTkinter)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-orange.svg)](http://makeapullrequest.com)
-[![Downloads](https://img.shields.io/badge/Downloads-1K%2B-brightgreen)]()
 
 </div>
 
 ---
 
-## 🚀 What is this?
+## What does it do?
 
-A **simple**, **fast**, and **beautiful** YouTube downloader. No subscriptions. No limits. Just paste a link and download.
+This is a desktop application that downloads videos from YouTube. You paste a link, choose quality, and save it to your computer.
 
-> Built with Python because I wanted something that works everywhere.
+## Features
 
----
+- Download single videos or entire playlists
+- Choose quality (from 240p to 4K)
+- Convert videos to MP3 audio
+- Download subtitles if available
+- Works with proxy servers
+- Dark and light interface
 
-## ✨ What can it do?
+## How it looks
 
-- ⚡ **Download videos** – Single or multiple, up to 4K.
-- 🎵 **Extract MP3** – Convert any video to high-quality audio.
-- 📁 **Playlists** – Download entire playlists in one click.
-- 📝 **Subtitles** – Get English & Persian subtitles.
-- 🌐 **Proxy support** – Use SOCKS5 or HTTP proxies.
-- 🎨 **Dark/Light mode** – Easy on your eyes.
+The interface has a URL bar, quality options, a progress bar, and a download button. Nothing complicated.
 
-![Demo](https://via.placeholder.com/800x450?text=Your+Screenshot+Here)
+## What you need
 
----
+- Python 3.12 or newer
+- FFmpeg (only if you want MP3 conversion)
 
-## 🛠️ How it works
+## How to run it
+
