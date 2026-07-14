@@ -57,9 +57,3 @@ MIT License. You can use and modify it freely.
 
 If you have questions or suggestions, open an issue on GitHub.
 
----
-
-<div align="center">
-Made with Python
-</div>
-
