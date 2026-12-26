@@ -1,98 +1,122 @@
-\# 🎬 YouTube Downloader Pro
+# 🎬 YouTube Downloader Pro
 
+<div align="center">
 
+**A simple and user-friendly desktop application for downloading YouTube videos.**
 
-\[!\[Python](https://img.shields.io/badge/Python-3.12-blue.svg)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/Python-3.12-blue.svg)](https://www.python.org/)
+[![CustomTkinter](https://img.shields.io/badge/UI-CustomTkinter-purple.svg)](https://github.com/TomSchimansky/CustomTkinter)
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-orange.svg)](http://makeapullrequest.com)
 
-\[!\[CustomTkinter](https://img.shields.io/badge/CustomTkinter-5.2.0-green.svg)](https://github.com/TomSchimansky/CustomTkinter)
+</div>
 
-\[!\[License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+---
 
-\[!\[PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
+## Overview
 
+YouTube Downloader Pro is a desktop application built with Python and CustomTkinter. It provides a graphical interface for downloading YouTube videos and playlists, selecting video quality, and converting videos to MP3 audio.
 
+The goal is to provide a simple and accessible downloading experience without requiring users to interact with command-line tools.
 
-A professional YouTube downloader with modern UI, proxy support, and advanced features.
+## Features
 
+- **Video Downloads:** Download individual YouTube videos.
+- **Playlist Downloads:** Download entire YouTube playlists.
+- **Quality Selection:** Choose video quality from 240p up to 4K, depending on availability.
+- **MP3 Conversion:** Extract and convert video audio to MP3.
+- **Subtitle Support:** Download available subtitles.
+- **Proxy Support:** Connect through proxy servers.
+- **Modern Interface:** Dark and light appearance modes.
+- **Download Progress:** Monitor download progress through the graphical interface.
 
+## Requirements
 
-\## ✨ Features
+Before installing the application, make sure you have:
 
+- Python 3.12 or newer.
+- FFmpeg (required for audio conversion and certain media processing operations).
 
+## Installation
 
-\- 📥 \*\*Download Videos\*\* - Single or multiple videos
+### 1. Clone the repository
 
-\- 📁 \*\*Playlist Support\*\* - Download entire playlists
-
-\- 🎵 \*\*MP3 Converter\*\* - Extract audio with 192kbps quality
-
-\- 📝 \*\*Subtitle Downloader\*\* - English \& Persian subtitles
-
-\- 🚀 \*\*Batch Download\*\* - Multiple URLs at once
-
-\- 🌐 \*\*Proxy Support\*\* - SOCKS5/HTTP proxies
-
-\- 🎨 \*\*Modern UI\*\* - Dark/Light theme with glassmorphism
-
-\- ⚡ \*\*Auto Quality\*\* - Best quality detection
-
-\- 📊 \*\*Real-time Progress\*\* - Speed, ETA, and progress bar
-
-
-
-\## 🖥️ Screenshots
-
-
-
-<p align="center">
-
-&#x20; <img src="screenshots/main.png" alt="Main Interface" width="600"/>
-
-&#x20; <br>
-
-&#x20; <em>Main Interface - Dark Theme</em>
-
-</p>
-
-
-
-\## 🛠️ Tech Stack
-
-
-
-\- \*\*Python 3.12\*\* - Core language
-
-\- \*\*CustomTkinter\*\* - Modern UI framework
-
-\- \*\*yt-dlp\*\* - YouTube download engine
-
-\- \*\*FFmpeg\*\* - Audio/Video processing
-
-\- \*\*Multi-threading\*\* - Concurrent downloads
-
-
-
-\## 📦 Installation
-
-
-
-\### Prerequisites
-
-\- Python 3.12 or higher
-
-\- FFmpeg (for audio conversion)
-
-
-
-\### Steps
-
-
-
-1\. Clone the repository:
+Open your terminal or command prompt and run:
 
 ```bash
+git clone https://github.com/arazinalti/Youtube-downloader-pro.git
+```
 
-git clone https://github.com/yourusername/youtube-downloader-pro.git
+### 2. Open the project directory
 
-cd youtube-downloader-pro
+```bash
+cd Youtube-downloader-pro
+```
 
+### 3. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Run the application
+
+**Windows:**
+
+```bash
+python main.py
+```
+
+**Linux / macOS:**
+
+```bash
+python3 main.py
+```
+
+**Note:** Cross-platform compatibility is still being improved. Some features may not work correctly on all operating systems.
+
+## How to Use
+
+1. Launch the application.
+2. Paste a YouTube video or playlist URL into the URL field.
+3. Click **Fetch Info** to retrieve the available video information.
+4. Select your preferred video quality or audio format.
+5. Choose the download location.
+6. Start the download and monitor its progress.
+
+## Project Structure
+
+The main project files include:
+
+| File | Description |
+|---|---|
+| `main.py` | Application entry point |
+| `downloader.py` | Video downloading functionality |
+| `ui.py` | Graphical user interface |
+| `requirements.txt` | Python dependencies |
+
+## Troubleshooting
+
+If you encounter problems while running the application:
+
+- Make sure Python 3.12 or newer is installed.
+- Verify that all dependencies have been installed successfully.
+- Make sure FFmpeg is installed and accessible if you are using audio conversion.
+- Check your internet connection and proxy configuration.
+- Make sure the YouTube URL is valid and accessible.
+
+If the problem persists, please open an issue on GitHub and include the error message and relevant logs.
+
+## Contributing
+
+Suggestions, bug reports, and contributions are welcome.
+
+If you find a bug or have an idea for improvement, feel free to open an issue or submit a pull request.
+
+## License
+
+This project is distributed under the MIT License. See the [LICENSE](LICENSE) file for more information.
+
+## Contact
+
+For questions, suggestions, or bug reports, please use the GitHub Issues section.
