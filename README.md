@@ -1,8 +1,8 @@
-<div align="center">
-
 # 🎬 YouTube Downloader Pro
 
-**A simple tool to download videos from YouTube**
+<div align="center">
+
+**A simple and user-friendly desktop application for downloading YouTube videos.**
 
 [![Python](https://img.shields.io/badge/Python-3.12-blue.svg)](https://www.python.org/)
 [![CustomTkinter](https://img.shields.io/badge/UI-CustomTkinter-purple.svg)](https://github.com/TomSchimansky/CustomTkinter)
@@ -13,47 +13,110 @@
 
 ---
 
-## What does it do?
+## Overview
 
-This is a desktop application that downloads videos from YouTube. You paste a link, choose quality, and save it to your computer.
+YouTube Downloader Pro is a desktop application built with Python and CustomTkinter. It provides a graphical interface for downloading YouTube videos and playlists, selecting video quality, and converting videos to MP3 audio.
+
+The goal is to provide a simple and accessible downloading experience without requiring users to interact with command-line tools.
 
 ## Features
 
-- Download single videos or entire playlists
-- Choose quality (from 240p to 4K)
-- Convert videos to MP3 audio
-- Download subtitles if available
-- Works with proxy servers
-- Dark and light interface
+- **Video Downloads:** Download individual YouTube videos.
+- **Playlist Downloads:** Download entire YouTube playlists.
+- **Quality Selection:** Choose video quality from 240p up to 4K, depending on availability.
+- **MP3 Conversion:** Extract and convert video audio to MP3.
+- **Subtitle Support:** Download available subtitles.
+- **Proxy Support:** Connect through proxy servers.
+- **Modern Interface:** Dark and light appearance modes.
+- **Download Progress:** Monitor download progress through the graphical interface.
 
-## How it looks
+## Requirements
 
-The interface has a URL bar, quality options, a progress bar, and a download button. Nothing complicated.
+Before installing the application, make sure you have:
 
-## What you need
+- Python 3.12 or newer.
+- FFmpeg (required for audio conversion and certain media processing operations).
 
-- Python 3.12 or newer
-- FFmpeg (only if you want MP3 conversion)
+## Installation
 
-## How to run it
+### 1. Clone the repository
 
+Open your terminal or command prompt and run:
+
+```bash
 git clone https://github.com/arazinalti/Youtube-downloader-pro.git
+```
+
+### 2. Open the project directory
+
+```bash
 cd Youtube-downloader-pro
+```
+
+### 3. Install dependencies
+
+```bash
 pip install -r requirements.txt
+```
+
+### 4. Run the application
+
+**Windows:**
+
+```bash
 python main.py
+```
 
-## Project files
+**Linux / macOS:**
 
-- main.py - starts the program
-- downloader.py - handles downloading
-- ui.py - the interface
-- requirements.txt - list of packages needed
+```bash
+python3 main.py
+```
+
+**Note:** Cross-platform compatibility is still being improved. Some features may not work correctly on all operating systems.
+
+## How to Use
+
+1. Launch the application.
+2. Paste a YouTube video or playlist URL into the URL field.
+3. Click **Fetch Info** to retrieve the available video information.
+4. Select your preferred video quality or audio format.
+5. Choose the download location.
+6. Start the download and monitor its progress.
+
+## Project Structure
+
+The main project files include:
+
+| File | Description |
+|---|---|
+| `main.py` | Application entry point |
+| `downloader.py` | Video downloading functionality |
+| `ui.py` | Graphical user interface |
+| `requirements.txt` | Python dependencies |
+
+## Troubleshooting
+
+If you encounter problems while running the application:
+
+- Make sure Python 3.12 or newer is installed.
+- Verify that all dependencies have been installed successfully.
+- Make sure FFmpeg is installed and accessible if you are using audio conversion.
+- Check your internet connection and proxy configuration.
+- Make sure the YouTube URL is valid and accessible.
+
+If the problem persists, please open an issue on GitHub and include the error message and relevant logs.
+
+## Contributing
+
+Suggestions, bug reports, and contributions are welcome.
+
+If you find a bug or have an idea for improvement, feel free to open an issue or submit a pull request.
 
 ## License
 
-MIT License. You can use and modify it freely.
+This project is distributed under the MIT License. See the [LICENSE](LICENSE) file for more information.
 
 ## Contact
 
-If you have questions or suggestions, open an issue on GitHub.
-
+For questions, suggestions, or bug reports, please use the GitHub Issues section.
